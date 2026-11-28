@@ -5906,6 +5906,18 @@
     "2026-11-27": {
       "checked_at": "2026-11-27T19:24:40.880776+00:00",
       "events": []
+    },
+    "2026-11-28": {
+      "checked_at": "2026-11-28T18:02:27.269909+00:00",
+      "events": [
+        {
+          "type": "new_player",
+          "player_id": "4596528",
+          "full_name": "Lawson Lovering",
+          "team_abbr": "MEM",
+          "message": "Lawson Lovering NBA rosterlarina yeni katildi (MEM)"
+        }
+      ]
     }
   }
 }

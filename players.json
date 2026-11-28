@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-27T19:24:40.884843+00:00",
-  "player_count": 530,
+  "generated_at": "2026-11-28T18:02:27.275909+00:00",
+  "player_count": 531,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -3613,6 +3613,20 @@
       "team_abbr": "MEM",
       "team_name": "Memphis Grizzlies",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5231919.png"
+    },
+    "4596528": {
+      "player_id": "4596528",
+      "full_name": "Lawson Lovering",
+      "position": "C",
+      "jersey_number": "34",
+      "height_cm": "216",
+      "weight": "233.0",
+      "age": 23,
+      "nationality": "USA",
+      "team_id": "29",
+      "team_abbr": "MEM",
+      "team_name": "Memphis Grizzlies",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4596528.png"
     },
     "4683934": {
       "player_id": "4683934",
