@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T18:02:27.275909+00:00",
-  "player_count": 531,
+  "generated_at": "2026-11-29T18:37:25.792449+00:00",
+  "player_count": 530,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -667,7 +667,7 @@
       "jersey_number": "30",
       "height_cm": "206",
       "weight": "250.0",
-      "age": 31,
+      "age": 32,
       "nationality": "USA",
       "team_id": "17",
       "team_abbr": "BKN",
@@ -4845,20 +4845,6 @@
       "team_abbr": "NYK",
       "team_name": "New York Knicks",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5211983.png"
-    },
-    "5289900": {
-      "player_id": "5289900",
-      "full_name": "Mohamed Diawara",
-      "position": "F",
-      "jersey_number": "51",
-      "height_cm": "206",
-      "weight": "225.0",
-      "age": 21,
-      "nationality": "France",
-      "team_id": "18",
-      "team_abbr": "NYK",
-      "team_name": "New York Knicks",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5289900.png"
     },
     "6585": {
       "player_id": "6585",

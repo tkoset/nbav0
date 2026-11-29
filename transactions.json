@@ -5918,6 +5918,18 @@
           "message": "Lawson Lovering NBA rosterlarina yeni katildi (MEM)"
         }
       ]
+    },
+    "2026-11-29": {
+      "checked_at": "2026-11-29T18:37:25.788302+00:00",
+      "events": [
+        {
+          "type": "left_league",
+          "player_id": "5289900",
+          "full_name": "Mohamed Diawara",
+          "team_abbr": "NYK",
+          "message": "Mohamed Diawara aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
