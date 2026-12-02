@@ -5942,6 +5942,25 @@
           "message": "Mohamed Diawara NBA rosterlarina yeni katildi (NYK)"
         }
       ]
+    },
+    "2026-12-02": {
+      "checked_at": "2026-12-02T07:45:15.034726+00:00",
+      "events": [
+        {
+          "type": "new_player",
+          "player_id": "4432174",
+          "full_name": "Cam Thomas",
+          "team_abbr": "UTA",
+          "message": "Cam Thomas NBA rosterlarina yeni katildi (UTA)"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4065673",
+          "full_name": "Tony Bradley",
+          "team_abbr": "UTA",
+          "message": "Tony Bradley aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
