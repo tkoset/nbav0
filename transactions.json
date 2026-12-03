@@ -5961,6 +5961,27 @@
           "message": "Tony Bradley aktif roster'lardan dustu (waived/retired/G-League)"
         }
       ]
+    },
+    "2026-12-03": {
+      "checked_at": "2026-12-03T12:25:16.947014+00:00",
+      "events": [
+        {
+          "type": "team_change",
+          "player_id": "4437244",
+          "full_name": "Jalen Green",
+          "from_team": "PHX",
+          "to_team": "NOP",
+          "message": "Jalen Green: PHX -> NOP"
+        },
+        {
+          "type": "team_change",
+          "player_id": "3907497",
+          "full_name": "Dejounte Murray",
+          "from_team": "NOP",
+          "to_team": "PHX",
+          "message": "Dejounte Murray: NOP -> PHX"
+        }
+      ]
     }
   }
 }
