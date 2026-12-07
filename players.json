@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T18:37:44.407679+00:00",
-  "player_count": 531,
+  "generated_at": "2026-12-07T23:42:29.989570+00:00",
+  "player_count": 530,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -4363,7 +4363,7 @@
       "jersey_number": "33",
       "height_cm": "198",
       "weight": "186.0",
-      "age": 20,
+      "age": 21,
       "nationality": "USA",
       "team_id": "16",
       "team_abbr": "MIN",
@@ -6371,20 +6371,6 @@
       "team_abbr": "SAC",
       "team_name": "Sacramento Kings",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4279318.png"
-    },
-    "2488653": {
-      "player_id": "2488653",
-      "full_name": "Mason Plumlee",
-      "position": "C",
-      "jersey_number": "24",
-      "height_cm": "213",
-      "weight": "254.0",
-      "age": 36,
-      "nationality": "USA",
-      "team_id": "23",
-      "team_abbr": "SAC",
-      "team_name": "Sacramento Kings",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/2488653.png"
     },
     "4898371": {
       "player_id": "4898371",

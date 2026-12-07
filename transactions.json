@@ -5994,6 +5994,18 @@
     "2026-12-06": {
       "checked_at": "2026-12-06T18:37:44.402507+00:00",
       "events": []
+    },
+    "2026-12-07": {
+      "checked_at": "2026-12-07T23:42:29.985170+00:00",
+      "events": [
+        {
+          "type": "left_league",
+          "player_id": "2488653",
+          "full_name": "Mason Plumlee",
+          "team_abbr": "SAC",
+          "message": "Mason Plumlee aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
