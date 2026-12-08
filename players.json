@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T23:42:29.989570+00:00",
-  "player_count": 530,
+  "generated_at": "2026-12-08T21:51:02.873131+00:00",
+  "player_count": 531,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -2753,7 +2753,7 @@
       "jersey_number": "12",
       "height_cm": "203",
       "weight": "200.0",
-      "age": 21,
+      "age": 22,
       "nationality": "Australia",
       "team_id": "11",
       "team_abbr": "IND",
@@ -7379,6 +7379,20 @@
       "team_abbr": "WAS",
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5160992.png"
+    },
+    "5106708": {
+      "player_id": "5106708",
+      "full_name": "John Ukomadu",
+      "position": "F",
+      "jersey_number": "14",
+      "height_cm": "201",
+      "weight": "195.0",
+      "age": 25,
+      "nationality": "USA",
+      "team_id": "27",
+      "team_abbr": "WAS",
+      "team_name": "Washington Wizards",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5106708.png"
     },
     "4997537": {
       "player_id": "4997537",

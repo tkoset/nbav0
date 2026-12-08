@@ -6006,6 +6006,18 @@
           "message": "Mason Plumlee aktif roster'lardan dustu (waived/retired/G-League)"
         }
       ]
+    },
+    "2026-12-08": {
+      "checked_at": "2026-12-08T21:51:02.866976+00:00",
+      "events": [
+        {
+          "type": "new_player",
+          "player_id": "5106708",
+          "full_name": "John Ukomadu",
+          "team_abbr": "WAS",
+          "message": "John Ukomadu NBA rosterlarina yeni katildi (WAS)"
+        }
+      ]
     }
   }
 }
