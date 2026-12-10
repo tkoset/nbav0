@@ -6018,6 +6018,25 @@
           "message": "John Ukomadu NBA rosterlarina yeni katildi (WAS)"
         }
       ]
+    },
+    "2026-12-10": {
+      "checked_at": "2026-12-10T00:42:45.316313+00:00",
+      "events": [
+        {
+          "type": "left_league",
+          "player_id": "5177362",
+          "full_name": "Riley Minix",
+          "team_abbr": "CLE",
+          "message": "Riley Minix aktif roster'lardan dustu (waived/retired/G-League)"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4432187",
+          "full_name": "Reece Beekman",
+          "team_abbr": "WAS",
+          "message": "Reece Beekman aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }

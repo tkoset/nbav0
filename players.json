@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T21:51:02.873131+00:00",
-  "player_count": 531,
+  "generated_at": "2026-12-10T00:42:45.320471+00:00",
+  "player_count": 529,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -359,7 +359,7 @@
       "jersey_number": "30",
       "height_cm": "203",
       "weight": "221.0",
-      "age": 28,
+      "age": 29,
       "nationality": "USA",
       "team_id": "2",
       "team_abbr": "BOS",
@@ -1345,20 +1345,6 @@
       "team_abbr": "CLE",
       "team_name": "Cleveland Cavaliers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4066757.png"
-    },
-    "5177362": {
-      "player_id": "5177362",
-      "full_name": "Riley Minix",
-      "position": "F",
-      "jersey_number": "12",
-      "height_cm": "201",
-      "weight": "230.0",
-      "age": 26,
-      "nationality": "USA",
-      "team_id": "5",
-      "team_abbr": "CLE",
-      "team_name": "Cleveland Cavaliers",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5177362.png"
     },
     "3908809": {
       "player_id": "3908809",
@@ -2865,7 +2851,7 @@
       "jersey_number": "10",
       "height_cm": "203",
       "weight": "203.0",
-      "age": 30,
+      "age": 31,
       "nationality": "USA",
       "team_id": "11",
       "team_abbr": "IND",
@@ -3831,7 +3817,7 @@
       "jersey_number": "0",
       "height_cm": "201",
       "weight": "220.0",
-      "age": 30,
+      "age": 31,
       "nationality": "Italy",
       "team_id": "14",
       "team_abbr": "MIA",
@@ -7183,20 +7169,6 @@
       "team_abbr": "WAS",
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4278129.png"
-    },
-    "4432187": {
-      "player_id": "4432187",
-      "full_name": "Reece Beekman",
-      "position": "G",
-      "jersey_number": "26",
-      "height_cm": "190",
-      "weight": "190.0",
-      "age": 25,
-      "nationality": "USA",
-      "team_id": "27",
-      "team_abbr": "WAS",
-      "team_name": "Washington Wizards",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432187.png"
     },
     "4845374": {
       "player_id": "4845374",
