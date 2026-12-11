@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T00:42:45.320471+00:00",
+  "generated_at": "2026-12-11T03:09:18.097474+00:00",
   "player_count": 529,
   "players": {
     "4278039": {
@@ -3383,7 +3383,7 @@
       "jersey_number": "30",
       "height_cm": "193",
       "weight": "209.0",
-      "age": 24,
+      "age": 25,
       "nationality": "USA",
       "team_id": "13",
       "team_abbr": "LAL",
@@ -3999,7 +3999,7 @@
       "jersey_number": "15",
       "height_cm": "208",
       "weight": "211.0",
-      "age": 19,
+      "age": 20,
       "nationality": "USA",
       "team_id": "15",
       "team_abbr": "MIL",
@@ -5581,7 +5581,7 @@
       "jersey_number": "99",
       "height_cm": "229",
       "weight": "299.0",
-      "age": 30,
+      "age": 31,
       "nationality": "Senegal",
       "team_id": "20",
       "team_abbr": "PHI",
@@ -6911,7 +6911,7 @@
       "jersey_number": "13",
       "height_cm": "211",
       "weight": "240.0",
-      "age": 23,
+      "age": 24,
       "nationality": "USA",
       "team_id": "26",
       "team_abbr": "UTA",
