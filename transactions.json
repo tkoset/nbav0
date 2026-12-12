@@ -6041,6 +6041,52 @@
     "2026-12-11": {
       "checked_at": "2026-12-11T03:09:18.093212+00:00",
       "events": []
+    },
+    "2026-12-12": {
+      "checked_at": "2026-12-12T03:07:17.271301+00:00",
+      "events": [
+        {
+          "type": "team_change",
+          "player_id": "4397688",
+          "full_name": "Trey Murphy III",
+          "from_team": "NOP",
+          "to_team": "BKN",
+          "message": "Trey Murphy III: NOP -> BKN"
+        },
+        {
+          "type": "team_change",
+          "player_id": "4277956",
+          "full_name": "Jordan Poole",
+          "from_team": "NOP",
+          "to_team": "BKN",
+          "message": "Jordan Poole: NOP -> BKN"
+        },
+        {
+          "type": "team_change",
+          "player_id": "3907823",
+          "full_name": "Terance Mann",
+          "from_team": "BKN",
+          "to_team": "NOP",
+          "message": "Terance Mann: BKN -> NOP"
+        },
+        {
+          "type": "team_change",
+          "player_id": "4278104",
+          "full_name": "Michael Porter Jr.",
+          "from_team": "BKN",
+          "to_team": "NOP",
+          "message": "Michael Porter Jr.: BKN -> NOP"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3907497",
+          "full_name": "Dejounte Murray",
+          "team_abbr": "PHX",
+          "old_number": "",
+          "new_number": "5",
+          "message": "Dejounte Murray forma numarasini degistirdi: # -> #5"
+        }
+      ]
     }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:09:18.097474+00:00",
+  "generated_at": "2026-12-12T03:07:17.275384+00:00",
   "player_count": 529,
   "players": {
     "4278039": {
@@ -590,20 +590,6 @@
       "team_name": "Brooklyn Nets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5174655.png"
     },
-    "3907823": {
-      "player_id": "3907823",
-      "full_name": "Terance Mann",
-      "position": "G",
-      "jersey_number": "14",
-      "height_cm": "198",
-      "weight": "215.0",
-      "age": 30,
-      "nationality": "USA",
-      "team_id": "17",
-      "team_abbr": "BKN",
-      "team_name": "Brooklyn Nets",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png"
-    },
     "4687718": {
       "player_id": "4687718",
       "full_name": "Josh Minott",
@@ -617,6 +603,20 @@
       "team_abbr": "BKN",
       "team_name": "Brooklyn Nets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4687718.png"
+    },
+    "4397688": {
+      "player_id": "4397688",
+      "full_name": "Trey Murphy III",
+      "position": "F",
+      "jersey_number": "25",
+      "height_cm": "203",
+      "weight": "206.0",
+      "age": 26,
+      "nationality": "USA",
+      "team_id": "17",
+      "team_abbr": "BKN",
+      "team_name": "Brooklyn Nets",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
     },
     "4702670": {
       "player_id": "4702670",
@@ -632,19 +632,19 @@
       "team_name": "Brooklyn Nets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4702670.png"
     },
-    "4278104": {
-      "player_id": "4278104",
-      "full_name": "Michael Porter Jr.",
-      "position": "F",
-      "jersey_number": "17",
-      "height_cm": "208",
-      "weight": "218.0",
-      "age": 28,
+    "4277956": {
+      "player_id": "4277956",
+      "full_name": "Jordan Poole",
+      "position": "G",
+      "jersey_number": "3",
+      "height_cm": "193",
+      "weight": "194.0",
+      "age": 27,
       "nationality": "USA",
       "team_id": "17",
       "team_abbr": "BKN",
       "team_name": "Brooklyn Nets",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png"
     },
     "5037873": {
       "player_id": "5037873",
@@ -3803,7 +3803,7 @@
       "jersey_number": "24",
       "height_cm": "188",
       "weight": "210.0",
-      "age": 22,
+      "age": 23,
       "nationality": "USA",
       "team_id": "14",
       "team_abbr": "MIA",
@@ -4580,6 +4580,20 @@
       "team_name": "New Orleans Pelicans",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3442.png"
     },
+    "3907823": {
+      "player_id": "3907823",
+      "full_name": "Terance Mann",
+      "position": "G",
+      "jersey_number": "",
+      "height_cm": "198",
+      "weight": "215.0",
+      "age": 30,
+      "nationality": "USA",
+      "team_id": "3",
+      "team_abbr": "NOP",
+      "team_name": "New Orleans Pelicans",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3907823.png"
+    },
     "4683634": {
       "player_id": "4683634",
       "full_name": "Bennedict Mathurin",
@@ -4636,20 +4650,6 @@
       "team_name": "New Orleans Pelicans",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5061589.png"
     },
-    "4397688": {
-      "player_id": "4397688",
-      "full_name": "Trey Murphy III",
-      "position": "F",
-      "jersey_number": "25",
-      "height_cm": "203",
-      "weight": "206.0",
-      "age": 26,
-      "nationality": "USA",
-      "team_id": "3",
-      "team_abbr": "NOP",
-      "team_name": "New Orleans Pelicans",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397688.png"
-    },
     "4703115": {
       "player_id": "4703115",
       "full_name": "Jaron Pierre Jr.",
@@ -4664,19 +4664,19 @@
       "team_name": "New Orleans Pelicans",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4703115.png"
     },
-    "4277956": {
-      "player_id": "4277956",
-      "full_name": "Jordan Poole",
-      "position": "G",
-      "jersey_number": "3",
-      "height_cm": "193",
-      "weight": "194.0",
-      "age": 27,
+    "4278104": {
+      "player_id": "4278104",
+      "full_name": "Michael Porter Jr.",
+      "position": "F",
+      "jersey_number": "",
+      "height_cm": "208",
+      "weight": "218.0",
+      "age": 28,
       "nationality": "USA",
       "team_id": "3",
       "team_abbr": "NOP",
       "team_name": "New Orleans Pelicans",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4277956.png"
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4278104.png"
     },
     "4869780": {
       "player_id": "4869780",
@@ -5872,7 +5872,7 @@
       "player_id": "3907497",
       "full_name": "Dejounte Murray",
       "position": "G",
-      "jersey_number": "",
+      "jersey_number": "5",
       "height_cm": "193",
       "weight": "180.0",
       "age": 30,
