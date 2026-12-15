@@ -6121,6 +6121,38 @@
           "message": "Drew Peterson NBA rosterlarina yeni katildi (CHI)"
         }
       ]
+    },
+    "2026-12-15": {
+      "checked_at": "2026-12-15T07:28:35.342395+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "4437244",
+          "full_name": "Jalen Green",
+          "team_abbr": "NOP",
+          "old_number": "",
+          "new_number": "4",
+          "message": "Jalen Green forma numarasini degistirdi: # -> #4"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3907823",
+          "full_name": "Terance Mann",
+          "team_abbr": "NOP",
+          "old_number": "",
+          "new_number": "3",
+          "message": "Terance Mann forma numarasini degistirdi: # -> #3"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "4278104",
+          "full_name": "Michael Porter Jr.",
+          "team_abbr": "NOP",
+          "old_number": "",
+          "new_number": "5",
+          "message": "Michael Porter Jr. forma numarasini degistirdi: # -> #5"
+        }
+      ]
     }
   }
 }
