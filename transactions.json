@@ -6155,18 +6155,8 @@
       ]
     },
     "2026-12-16": {
-      "checked_at": "2026-12-16T04:42:24.574790+00:00",
-      "events": [
-        {
-          "type": "jersey_change",
-          "player_id": "3907497",
-          "full_name": "Dejounte Murray",
-          "team_abbr": "PHX",
-          "old_number": "",
-          "new_number": "5",
-          "message": "Dejounte Murray forma numarasini degistirdi: # -> #5"
-        }
-      ]
+      "checked_at": "2026-12-16T19:50:44.279411+00:00",
+      "events": []
     }
   }
 }
