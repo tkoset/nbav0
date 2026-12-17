@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:50:44.285648+00:00",
+  "generated_at": "2026-12-17T16:22:18.800405+00:00",
   "player_count": 530,
   "players": {
     "4278039": {
@@ -1822,19 +1822,33 @@
       "team_name": "Denver Nuggets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4065813.png"
     },
-    "3064290": {
-      "player_id": "3064290",
-      "full_name": "Aaron Gordon",
-      "position": "F",
-      "jersey_number": "32",
-      "height_cm": "203",
-      "weight": "235.0",
-      "age": 31,
+    "2991139": {
+      "player_id": "2991139",
+      "full_name": "Kris Dunn",
+      "position": "G",
+      "jersey_number": "",
+      "height_cm": "190",
+      "weight": "205.0",
+      "age": 32,
       "nationality": "USA",
       "team_id": "7",
       "team_abbr": "DEN",
       "team_name": "Denver Nuggets",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png"
+    },
+    "4066648": {
+      "player_id": "4066648",
+      "full_name": "Rui Hachimura",
+      "position": "F",
+      "jersey_number": "",
+      "height_cm": "203",
+      "weight": "230.0",
+      "age": 28,
+      "nationality": "Japan",
+      "team_id": "7",
+      "team_abbr": "DEN",
+      "team_name": "Denver Nuggets",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png"
     },
     "4433607": {
       "player_id": "4433607",
@@ -1920,6 +1934,20 @@
       "team_name": "Denver Nuggets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3135046.png"
     },
+    "3936099": {
+      "player_id": "3936099",
+      "full_name": "Derrick Jones Jr.",
+      "position": "F",
+      "jersey_number": "",
+      "height_cm": "198",
+      "weight": "210.0",
+      "age": 29,
+      "nationality": "USA",
+      "team_id": "7",
+      "team_abbr": "DEN",
+      "team_name": "Denver Nuggets",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png"
+    },
     "3936299": {
       "player_id": "3936299",
       "full_name": "Jamal Murray",
@@ -1947,20 +1975,6 @@
       "team_abbr": "DEN",
       "team_name": "Denver Nuggets",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4433629.png"
-    },
-    "4431690": {
-      "player_id": "4431690",
-      "full_name": "Zeke Nnaji",
-      "position": "F",
-      "jersey_number": "22",
-      "height_cm": "208",
-      "weight": "240.0",
-      "age": 25,
-      "nationality": "USA",
-      "team_id": "7",
-      "team_abbr": "DEN",
-      "team_name": "Denver Nuggets",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png"
     },
     "4432181": {
       "player_id": "4432181",
@@ -3012,20 +3026,6 @@
       "team_name": "LA Clippers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5106258.png"
     },
-    "2991139": {
-      "player_id": "2991139",
-      "full_name": "Kris Dunn",
-      "position": "G",
-      "jersey_number": "8",
-      "height_cm": "190",
-      "weight": "205.0",
-      "age": 32,
-      "nationality": "USA",
-      "team_id": "12",
-      "team_abbr": "LAC",
-      "team_name": "LA Clippers",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/2991139.png"
-    },
     "4396907": {
       "player_id": "4396907",
       "full_name": "Darius Garland",
@@ -3040,19 +3040,19 @@
       "team_name": "LA Clippers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4396907.png"
     },
-    "4066648": {
-      "player_id": "4066648",
-      "full_name": "Rui Hachimura",
+    "3064290": {
+      "player_id": "3064290",
+      "full_name": "Aaron Gordon",
       "position": "F",
-      "jersey_number": "28",
+      "jersey_number": "32",
       "height_cm": "203",
-      "weight": "230.0",
-      "age": 28,
-      "nationality": "Japan",
+      "weight": "235.0",
+      "age": 31,
+      "nationality": "USA",
       "team_id": "12",
       "team_abbr": "LAC",
       "team_name": "LA Clippers",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4066648.png"
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3064290.png"
     },
     "3913176": {
       "player_id": "3913176",
@@ -3081,20 +3081,6 @@
       "team_abbr": "LAC",
       "team_name": "LA Clippers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432170.png"
-    },
-    "3936099": {
-      "player_id": "3936099",
-      "full_name": "Derrick Jones Jr.",
-      "position": "F",
-      "jersey_number": "5",
-      "height_cm": "198",
-      "weight": "210.0",
-      "age": 29,
-      "nationality": "USA",
-      "team_id": "12",
-      "team_abbr": "LAC",
-      "team_name": "LA Clippers",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3936099.png"
     },
     "3448": {
       "player_id": "3448",
@@ -3165,6 +3151,20 @@
       "team_abbr": "LAC",
       "team_name": "LA Clippers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5108024.png"
+    },
+    "4431690": {
+      "player_id": "4431690",
+      "full_name": "Zeke Nnaji",
+      "position": "F",
+      "jersey_number": "22",
+      "height_cm": "208",
+      "weight": "240.0",
+      "age": 25,
+      "nationality": "USA",
+      "team_id": "12",
+      "team_abbr": "LAC",
+      "team_name": "LA Clippers",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431690.png"
     },
     "4398390": {
       "player_id": "4398390",
@@ -5959,7 +5959,7 @@
       "jersey_number": "25",
       "height_cm": "216",
       "weight": "240.0",
-      "age": 24,
+      "age": 25,
       "nationality": "USA",
       "team_id": "21",
       "team_abbr": "PHX",
@@ -6253,7 +6253,7 @@
       "jersey_number": "32",
       "height_cm": "208",
       "weight": "255.0",
-      "age": 24,
+      "age": 25,
       "nationality": "USA",
       "team_id": "23",
       "team_abbr": "SAC",

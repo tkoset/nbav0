@@ -6157,6 +6157,51 @@
     "2026-12-16": {
       "checked_at": "2026-12-16T19:50:44.279411+00:00",
       "events": []
+    },
+    "2026-12-17": {
+      "checked_at": "2026-12-17T16:22:18.794904+00:00",
+      "events": [
+        {
+          "type": "team_change",
+          "player_id": "2991139",
+          "full_name": "Kris Dunn",
+          "from_team": "LAC",
+          "to_team": "DEN",
+          "message": "Kris Dunn: LAC -> DEN"
+        },
+        {
+          "type": "team_change",
+          "player_id": "4066648",
+          "full_name": "Rui Hachimura",
+          "from_team": "LAC",
+          "to_team": "DEN",
+          "message": "Rui Hachimura: LAC -> DEN"
+        },
+        {
+          "type": "team_change",
+          "player_id": "3936099",
+          "full_name": "Derrick Jones Jr.",
+          "from_team": "LAC",
+          "to_team": "DEN",
+          "message": "Derrick Jones Jr.: LAC -> DEN"
+        },
+        {
+          "type": "team_change",
+          "player_id": "3064290",
+          "full_name": "Aaron Gordon",
+          "from_team": "DEN",
+          "to_team": "LAC",
+          "message": "Aaron Gordon: DEN -> LAC"
+        },
+        {
+          "type": "team_change",
+          "player_id": "4431690",
+          "full_name": "Zeke Nnaji",
+          "from_team": "DEN",
+          "to_team": "LAC",
+          "message": "Zeke Nnaji: DEN -> LAC"
+        }
+      ]
     }
   }
 }
