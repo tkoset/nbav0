@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:08:04.016059+00:00",
+  "generated_at": "2026-12-19T15:26:02.760484+00:00",
   "player_count": 530,
   "players": {
     "4278039": {
@@ -135,7 +135,7 @@
       "jersey_number": "1",
       "height_cm": "203",
       "weight": "219.0",
-      "age": 24,
+      "age": 25,
       "nationality": "USA",
       "team_id": "1",
       "team_abbr": "ATL",
@@ -3719,7 +3719,7 @@
       "jersey_number": "10",
       "height_cm": "185",
       "weight": "190.0",
-      "age": 23,
+      "age": 24,
       "nationality": "USA",
       "team_id": "29",
       "team_abbr": "MEM",
