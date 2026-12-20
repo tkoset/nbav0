@@ -6210,6 +6210,63 @@
     "2026-12-19": {
       "checked_at": "2026-12-19T15:26:02.756244+00:00",
       "events": []
+    },
+    "2026-12-20": {
+      "checked_at": "2026-12-20T15:37:23.178844+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "4684443",
+          "full_name": "Rafael Castro",
+          "team_abbr": "ATL",
+          "old_number": "",
+          "new_number": "30",
+          "message": "Rafael Castro forma numarasini degistirdi: # -> #30"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "2991139",
+          "full_name": "Kris Dunn",
+          "team_abbr": "DEN",
+          "old_number": "",
+          "new_number": "22",
+          "message": "Kris Dunn forma numarasini degistirdi: # -> #22"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "4066648",
+          "full_name": "Rui Hachimura",
+          "team_abbr": "DEN",
+          "old_number": "",
+          "new_number": "8",
+          "message": "Rui Hachimura forma numarasini degistirdi: # -> #8"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3936099",
+          "full_name": "Derrick Jones Jr.",
+          "team_abbr": "DEN",
+          "old_number": "",
+          "new_number": "24",
+          "message": "Derrick Jones Jr. forma numarasini degistirdi: # -> #24"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "5105817",
+          "full_name": "Carson Cooper",
+          "team_abbr": "LAL",
+          "old_number": "",
+          "new_number": "20",
+          "message": "Carson Cooper forma numarasini degistirdi: # -> #20"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4593049",
+          "full_name": "Orlando Robinson",
+          "team_abbr": "CHI",
+          "message": "Orlando Robinson aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
