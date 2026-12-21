@@ -6267,6 +6267,53 @@
           "message": "Orlando Robinson aktif roster'lardan dustu (waived/retired/G-League)"
         }
       ]
+    },
+    "2026-12-21": {
+      "checked_at": "2026-12-21T19:44:38.178172+00:00",
+      "events": [
+        {
+          "type": "team_change",
+          "player_id": "4683935",
+          "full_name": "Blake Wesley",
+          "from_team": "LAC",
+          "to_team": "IND",
+          "message": "Blake Wesley: LAC -> IND"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3064290",
+          "full_name": "Aaron Gordon",
+          "team_abbr": "LAC",
+          "old_number": "",
+          "new_number": "32",
+          "message": "Aaron Gordon forma numarasini degistirdi: # -> #32"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "4431690",
+          "full_name": "Zeke Nnaji",
+          "team_abbr": "LAC",
+          "old_number": "",
+          "new_number": "22",
+          "message": "Zeke Nnaji forma numarasini degistirdi: # -> #22"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3907497",
+          "full_name": "Dejounte Murray",
+          "team_abbr": "PHX",
+          "old_number": "",
+          "new_number": "5",
+          "message": "Dejounte Murray forma numarasini degistirdi: # -> #5"
+        },
+        {
+          "type": "new_player",
+          "player_id": "4279143",
+          "full_name": "Tyreke Key",
+          "team_abbr": "TOR",
+          "message": "Tyreke Key NBA rosterlarina yeni katildi (TOR)"
+        }
+      ]
     }
   }
 }

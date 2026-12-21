@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T15:37:23.183150+00:00",
-  "player_count": 529,
+  "generated_at": "2026-12-21T19:44:38.182539+00:00",
+  "player_count": 530,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -1577,7 +1577,7 @@
       "jersey_number": "32",
       "height_cm": "206",
       "weight": "205.0",
-      "age": 19,
+      "age": 20,
       "nationality": "USA",
       "team_id": "6",
       "team_abbr": "DAL",
@@ -2956,6 +2956,20 @@
       "team_name": "Indiana Pacers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5106060.png"
     },
+    "4683935": {
+      "player_id": "4683935",
+      "full_name": "Blake Wesley",
+      "position": "G",
+      "jersey_number": "8",
+      "height_cm": "193",
+      "weight": "190.0",
+      "age": 23,
+      "nationality": "USA",
+      "team_id": "11",
+      "team_abbr": "IND",
+      "team_name": "Indiana Pacers",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4683935.png"
+    },
     "4017837": {
       "player_id": "4017837",
       "full_name": "Ivica Zubac",
@@ -3030,7 +3044,7 @@
       "player_id": "3064290",
       "full_name": "Aaron Gordon",
       "position": "F",
-      "jersey_number": "",
+      "jersey_number": "32",
       "height_cm": "203",
       "weight": "235.0",
       "age": 31,
@@ -3142,7 +3156,7 @@
       "player_id": "4431690",
       "full_name": "Zeke Nnaji",
       "position": "F",
-      "jersey_number": "",
+      "jersey_number": "22",
       "height_cm": "208",
       "weight": "240.0",
       "age": 25,
@@ -3207,20 +3221,6 @@
       "team_abbr": "LAC",
       "team_name": "LA Clippers",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5254165.png"
-    },
-    "4683935": {
-      "player_id": "4683935",
-      "full_name": "Blake Wesley",
-      "position": "G",
-      "jersey_number": "20",
-      "height_cm": "193",
-      "weight": "190.0",
-      "age": 23,
-      "nationality": "USA",
-      "team_id": "12",
-      "team_abbr": "LAC",
-      "team_name": "LA Clippers",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4683935.png"
     },
     "5113969": {
       "player_id": "5113969",
@@ -5872,7 +5872,7 @@
       "player_id": "3907497",
       "full_name": "Dejounte Murray",
       "position": "G",
-      "jersey_number": "",
+      "jersey_number": "5",
       "height_cm": "193",
       "weight": "180.0",
       "age": 30,
@@ -6505,7 +6505,7 @@
       "jersey_number": "4",
       "height_cm": "190",
       "weight": "190.0",
-      "age": 28,
+      "age": 29,
       "nationality": "USA",
       "team_id": "24",
       "team_abbr": "SAS",
@@ -6777,6 +6777,20 @@
       "team_abbr": "TOR",
       "team_name": "Toronto Raptors",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4431684.png"
+    },
+    "4279143": {
+      "player_id": "4279143",
+      "full_name": "Tyreke Key",
+      "position": "G",
+      "jersey_number": "11",
+      "height_cm": "188",
+      "weight": "207.0",
+      "age": 28,
+      "nationality": "USA",
+      "team_id": "28",
+      "team_abbr": "TOR",
+      "team_name": "Toronto Raptors",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4279143.png"
     },
     "6450": {
       "player_id": "6450",
