@@ -6314,6 +6314,20 @@
           "message": "Tyreke Key NBA rosterlarina yeni katildi (TOR)"
         }
       ]
+    },
+    "2026-12-22": {
+      "checked_at": "2026-12-22T17:28:19.261112+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "3137259",
+          "full_name": "Gabe Vincent",
+          "team_abbr": "SAC",
+          "old_number": "",
+          "new_number": "10",
+          "message": "Gabe Vincent forma numarasini degistirdi: # -> #10"
+        }
+      ]
     }
   }
 }
