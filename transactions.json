@@ -6336,6 +6336,29 @@
     "2026-12-24": {
       "checked_at": "2026-12-24T17:08:15.883803+00:00",
       "events": []
+    },
+    "2026-12-25": {
+      "checked_at": "2026-12-25T17:09:37.222736+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "4432185",
+          "full_name": "Micah Peavy",
+          "team_abbr": "OKC",
+          "old_number": "",
+          "new_number": "16",
+          "message": "Micah Peavy forma numarasini degistirdi: # -> #16"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "3907497",
+          "full_name": "Dejounte Murray",
+          "team_abbr": "PHX",
+          "old_number": "5",
+          "new_number": "4",
+          "message": "Dejounte Murray forma numarasini degistirdi: #5 -> #4"
+        }
+      ]
     }
   }
 }
