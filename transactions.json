@@ -6359,6 +6359,27 @@
           "message": "Dejounte Murray forma numarasini degistirdi: #5 -> #4"
         }
       ]
+    },
+    "2026-12-26": {
+      "checked_at": "2026-12-26T16:08:26.548233+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "4433569",
+          "full_name": "Johni Broome",
+          "team_abbr": "MIN",
+          "old_number": "22",
+          "new_number": "12",
+          "message": "Johni Broome forma numarasini degistirdi: #22 -> #12"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4277843",
+          "full_name": "Gary Trent Jr.",
+          "team_abbr": "MIL",
+          "message": "Gary Trent Jr. aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
