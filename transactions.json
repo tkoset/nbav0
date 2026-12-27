@@ -6380,6 +6380,27 @@
           "message": "Gary Trent Jr. aktif roster'lardan dustu (waived/retired/G-League)"
         }
       ]
+    },
+    "2026-12-27": {
+      "checked_at": "2026-12-27T16:52:27.199553+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "4593043",
+          "full_name": "John Tonje",
+          "team_abbr": "POR",
+          "old_number": "2",
+          "new_number": "4",
+          "message": "John Tonje forma numarasini degistirdi: #2 -> #4"
+        },
+        {
+          "type": "new_player",
+          "player_id": "4277843",
+          "full_name": "Gary Trent Jr.",
+          "team_abbr": "POR",
+          "message": "Gary Trent Jr. NBA rosterlarina yeni katildi (POR)"
+        }
+      ]
     }
   }
 }
