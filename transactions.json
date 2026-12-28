@@ -6401,6 +6401,18 @@
           "message": "Gary Trent Jr. NBA rosterlarina yeni katildi (POR)"
         }
       ]
+    },
+    "2026-12-28": {
+      "checked_at": "2026-12-28T20:42:08.451651+00:00",
+      "events": [
+        {
+          "type": "left_league",
+          "player_id": "3978",
+          "full_name": "DeMar DeRozan",
+          "team_abbr": "DEN",
+          "message": "DeMar DeRozan aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }
