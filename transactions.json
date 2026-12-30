@@ -6417,6 +6417,64 @@
     "2026-12-29": {
       "checked_at": "2026-12-29T17:49:25.223982+00:00",
       "events": []
+    },
+    "2026-12-30": {
+      "checked_at": "2026-12-30T23:02:19.377512+00:00",
+      "events": [
+        {
+          "type": "team_change",
+          "player_id": "6583",
+          "full_name": "Anthony Davis",
+          "from_team": "WAS",
+          "to_team": "GSW",
+          "message": "Anthony Davis: WAS -> GSW"
+        },
+        {
+          "type": "new_player",
+          "player_id": "4590360",
+          "full_name": "Chucky Hepburn",
+          "team_abbr": "UTA",
+          "message": "Chucky Hepburn NBA rosterlarina yeni katildi (UTA)"
+        },
+        {
+          "type": "team_change",
+          "player_id": "6589",
+          "full_name": "Draymond Green",
+          "from_team": "GSW",
+          "to_team": "WAS",
+          "message": "Draymond Green: GSW -> WAS"
+        },
+        {
+          "type": "team_change",
+          "player_id": "4432171",
+          "full_name": "Moses Moody",
+          "from_team": "GSW",
+          "to_team": "WAS",
+          "message": "Moses Moody: GSW -> WAS"
+        },
+        {
+          "type": "team_change",
+          "player_id": "3102531",
+          "full_name": "Kristaps Porzingis",
+          "from_team": "GSW",
+          "to_team": "WAS",
+          "message": "Kristaps Porzingis: GSW -> WAS"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4397689",
+          "full_name": "Drew Peterson",
+          "team_abbr": "CHI",
+          "message": "Drew Peterson aktif roster'lardan dustu (waived/retired/G-League)"
+        },
+        {
+          "type": "left_league",
+          "player_id": "4683736",
+          "full_name": "Kobe Bufkin",
+          "team_abbr": "UTA",
+          "message": "Kobe Bufkin aktif roster'lardan dustu (waived/retired/G-League)"
+        }
+      ]
     }
   }
 }

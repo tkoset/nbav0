@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:49:25.229694+00:00",
-  "player_count": 529,
+  "generated_at": "2026-12-30T23:02:19.384498+00:00",
+  "player_count": 528,
   "players": {
     "4278039": {
       "player_id": "4278039",
@@ -1150,20 +1150,6 @@
       "team_name": "Chicago Bulls",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432822.png"
     },
-    "4397689": {
-      "player_id": "4397689",
-      "full_name": "Drew Peterson",
-      "position": "F",
-      "jersey_number": "13",
-      "height_cm": "203",
-      "weight": "205.0",
-      "age": 27,
-      "nationality": "USA",
-      "team_id": "4",
-      "team_abbr": "CHI",
-      "team_name": "Chicago Bulls",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397689.png"
-    },
     "2595516": {
       "player_id": "2595516",
       "full_name": "Norman Powell",
@@ -2284,19 +2270,19 @@
       "team_name": "Golden State Warriors",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3975.png"
     },
-    "6589": {
-      "player_id": "6589",
-      "full_name": "Draymond Green",
+    "6583": {
+      "player_id": "6583",
+      "full_name": "Anthony Davis",
       "position": "F",
-      "jersey_number": "23",
-      "height_cm": "198",
-      "weight": "230.0",
-      "age": 36,
+      "jersey_number": "",
+      "height_cm": "208",
+      "weight": "253.0",
+      "age": 33,
       "nationality": "USA",
       "team_id": "9",
       "team_abbr": "GSW",
       "team_name": "Golden State Warriors",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png"
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
     },
     "3213": {
       "player_id": "3213",
@@ -2368,20 +2354,6 @@
       "team_name": "Golden State Warriors",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4066436.png"
     },
-    "4432171": {
-      "player_id": "4432171",
-      "full_name": "Moses Moody",
-      "position": "G",
-      "jersey_number": "4",
-      "height_cm": "196",
-      "weight": "211.0",
-      "age": 24,
-      "nationality": "USA",
-      "team_id": "9",
-      "team_abbr": "GSW",
-      "team_name": "Golden State Warriors",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png"
-    },
     "2990969": {
       "player_id": "2990969",
       "full_name": "Georges Niang",
@@ -2423,20 +2395,6 @@
       "team_abbr": "GSW",
       "team_name": "Golden State Warriors",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4709138.png"
-    },
-    "3102531": {
-      "player_id": "3102531",
-      "full_name": "Kristaps Porzingis",
-      "position": "C",
-      "jersey_number": "7",
-      "height_cm": "218",
-      "weight": "240.0",
-      "age": 31,
-      "nationality": "Latvia",
-      "team_id": "9",
-      "team_abbr": "GSW",
-      "team_name": "Golden State Warriors",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3102531.png"
     },
     "4897262": {
       "player_id": "4897262",
@@ -6946,20 +6904,6 @@
       "team_name": "Utah Jazz",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4277919.png"
     },
-    "4683736": {
-      "player_id": "4683736",
-      "full_name": "Kobe Bufkin",
-      "position": "G",
-      "jersey_number": "0",
-      "height_cm": "193",
-      "weight": "195.0",
-      "age": 23,
-      "nationality": "USA",
-      "team_id": "26",
-      "team_abbr": "UTA",
-      "team_name": "Utah Jazz",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4683736.png"
-    },
     "4683766": {
       "player_id": "4683766",
       "full_name": "Isaiah Collier",
@@ -7029,6 +6973,20 @@
       "team_abbr": "UTA",
       "team_name": "Utah Jazz",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4397077.png"
+    },
+    "4590360": {
+      "player_id": "4590360",
+      "full_name": "Chucky Hepburn",
+      "position": "G",
+      "jersey_number": "",
+      "height_cm": "183",
+      "weight": "193.0",
+      "age": 23,
+      "nationality": "USA",
+      "team_id": "26",
+      "team_abbr": "UTA",
+      "team_name": "Utah Jazz",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4590360.png"
     },
     "4433618": {
       "player_id": "4433618",
@@ -7212,20 +7170,6 @@
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5104155.png"
     },
-    "6583": {
-      "player_id": "6583",
-      "full_name": "Anthony Davis",
-      "position": "F",
-      "jersey_number": "23",
-      "height_cm": "208",
-      "weight": "253.0",
-      "age": 33,
-      "nationality": "USA",
-      "team_id": "27",
-      "team_abbr": "WAS",
-      "team_name": "Washington Wizards",
-      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/6583.png"
-    },
     "5142718": {
       "player_id": "5142718",
       "full_name": "AJ Dybantsa",
@@ -7267,6 +7211,20 @@
       "team_abbr": "WAS",
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/2581184.png"
+    },
+    "6589": {
+      "player_id": "6589",
+      "full_name": "Draymond Green",
+      "position": "PF",
+      "jersey_number": "23",
+      "height_cm": "198",
+      "weight": "230.0",
+      "age": 36,
+      "nationality": "USA",
+      "team_id": "27",
+      "team_abbr": "WAS",
+      "team_name": "Washington Wizards",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/6589.png"
     },
     "5238230": {
       "player_id": "5238230",
@@ -7310,6 +7268,20 @@
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/6609.png"
     },
+    "4432171": {
+      "player_id": "4432171",
+      "full_name": "Moses Moody",
+      "position": "G",
+      "jersey_number": "4",
+      "height_cm": "196",
+      "weight": "211.0",
+      "age": 24,
+      "nationality": "USA",
+      "team_id": "27",
+      "team_abbr": "WAS",
+      "team_name": "Washington Wizards",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/4432171.png"
+    },
     "5105841": {
       "player_id": "5105841",
       "full_name": "Felix Okpara",
@@ -7323,6 +7295,20 @@
       "team_abbr": "WAS",
       "team_name": "Washington Wizards",
       "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/5105841.png"
+    },
+    "3102531": {
+      "player_id": "3102531",
+      "full_name": "Kristaps Porzingis",
+      "position": "C",
+      "jersey_number": "",
+      "height_cm": "218",
+      "weight": "240.0",
+      "age": 31,
+      "nationality": "Latvia",
+      "team_id": "27",
+      "team_abbr": "WAS",
+      "team_name": "Washington Wizards",
+      "photo_url": "https://a.espncdn.com/i/headshots/nba/players/full/3102531.png"
     },
     "5144126": {
       "player_id": "5144126",
