@@ -6475,6 +6475,29 @@
           "message": "Kobe Bufkin aktif roster'lardan dustu (waived/retired/G-League)"
         }
       ]
+    },
+    "2026-12-31": {
+      "checked_at": "2026-12-31T17:46:43.426110+00:00",
+      "events": [
+        {
+          "type": "jersey_change",
+          "player_id": "6583",
+          "full_name": "Anthony Davis",
+          "team_abbr": "GSW",
+          "old_number": "",
+          "new_number": "3",
+          "message": "Anthony Davis forma numarasini degistirdi: # -> #3"
+        },
+        {
+          "type": "jersey_change",
+          "player_id": "4431690",
+          "full_name": "Zeke Nnaji",
+          "team_abbr": "LAC",
+          "old_number": "22",
+          "new_number": "20",
+          "message": "Zeke Nnaji forma numarasini degistirdi: #22 -> #20"
+        }
+      ]
     }
   }
 }
